@@ -45,6 +45,7 @@ class DecideBody(BaseModel):
     recommendation: dict | None = None
 
 
+@app.get("/")
 @app.get("/api/health")
 def health():
     return {"ok": True, "service": "ReliefMesh AI FastAPI", "version": "2.0.0"}
