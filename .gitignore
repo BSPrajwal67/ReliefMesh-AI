@@ -1,0 +1,25 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+reliefmesh_ai/.streamlit/secrets.toml
+
+# Local SQLite Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & Temporary Files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
