@@ -23,3 +23,7 @@ reliefmesh_ai/.streamlit/secrets.toml
 .DS_Store
 Thumbs.db
 
+
+# Next.js
+node_modules/
+.next/
