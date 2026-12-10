@@ -1,0 +1,10 @@
+# Exclude Streamlit UI, backups, Next.js frontend, and tests from the reliefmesh-api Vercel bundle
+reliefmesh_ai/app.py
+reliefmesh_ai/app_backup.py
+reliefmesh_ai/app_v2_backup.py
+reliefmesh_ai/reliefmesh_demo.db
+web/
+tests/
+.venv/
+__pycache__/
+*.pyc
